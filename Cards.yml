@@ -1,0 +1,369 @@
+
+# Ideas
+# - know the target's move in advance
+
+
+
+# -------------- DAMAGE --------------
+
+# High (5+)
+Lay Waste:
+  speed: -1
+  targets: |
+    ... O ...
+  damage: 2X
+  effect: X is the number of cards you played since the end of your previous turn.
+
+Cutting Winds:
+  speed: 3
+  targets: |
+    [ O X ... X O ]
+  type: Frost
+  damage: X
+  effect: Discard a card. X is its speed.
+
+Coup de Grace:
+  speed: 5
+  targets: |
+    [ X ... O ...
+  damage: 3
+  type: Blood
+  effect: Deals +4 Damage if your deck is empty.
+
+Berserker Strike:
+  speed: 4
+  targets: |
+    ... O ... X ]
+  damage: 6
+  type: Fire
+  effect: Take 1 Damage and get 1 Wound.
+
+Reckless Force:
+  speed: 2
+  targets: |
+    [ O X O X O X ...
+  damage: 5
+  type: Lightning
+  effect: Take 1 Damage.
+
+Rapid Fire:
+  speed: 1
+  effect: Attack with a weapon 3 times (at this card's speed).
+
+# Medium (4)
+Heavy Strike:
+  speed: 2
+  targets: |
+    [ O O ...
+  damage: 4
+  type: Physical
+  effect: Target gets -1 Speed.
+
+Swift Blow:
+  speed: 4
+  effect: Make a weapon attack that deals +3 Damage (at this card's speed).
+
+Opening Note:
+  speed: 3
+  targets: |
+    ... O ... X ]
+  damage: X
+  type: Lightning
+  effect: X is the speed of the target's current attack (if any).
+
+Cauterizing Blow:
+  speed: 3
+  targets: |
+    ... O ...
+  damage: 2
+  type: Fire
+  effect: If this kills the target, Trash one Wound (of any type) from your Build.
+
+Magic Arrow:
+  speed: 3
+  targets: |
+    [ X ... O ...
+  damage: 1-6
+  effect: Choose the Damage type from Fire, Frost or Lightning.
+
+Prime Attack:
+  speed: 5
+  targets: |
+    ... O ...
+  type: Lightning
+  damage: 2 + X
+  effect: X is the number of Prime Attack cards in your Discard pile.
+
+Last Percent:
+  speed: 4
+  targets: |
+    ... O ...
+  damage: X
+  type: Fire
+  effect: X is the 50% of the number of cards in your Discard pile.
+
+Overcharge:
+  speed: 5
+  targets: |
+    ... O ...
+  effect: For each Fire, Frost and Lightning card in your Discard pile, deal 1 Damage of that type (can choose different targets).
+
+
+# Low (2-)
+Winter Claws:
+  speed: 3
+  targets: |
+    ... O ... X ]
+  damage: 2
+  type: Frost
+  effect: Debuff. Target takes +50% Damage from the next attack on it.
+
+Backpedal Jab:
+  speed: 3
+  targets: |
+    ... O O ]
+  damage: 2
+  type: Lightning
+  effect: Draw a card.
+
+Thievery:
+  speed: 2
+  damage: 2
+  type: Cold
+  effect: Gain 1 Gold.
+
+Throw Knife:
+  speed: 7
+  targets: |
+    [ X ... O ...
+  damage: 1
+  type: Physical
+  effect: When played, play another card.
+
+Burning Shiv:
+  damage: 1
+  type: Fire
+  effect: Automatically played (Quickly) when destroyed.
+
+# AoE
+Gathering Storm:
+  speed: 0
+  targets: |
+    ... OOOO ...
+  damage: X
+  type: Frost
+  effect: Discard X cards from your hand.
+
+Cleave:
+  speed: 1
+  targets: |
+    ... OOO ...
+  damage: 2
+  type: Blood
+
+Thunder Lance:
+  speed: 3
+  targets: |
+    [ OO ...
+  damage: 2
+  type: Lightning
+
+
+# Defense
+
+Retaliation:
+  speed: 4
+  effect: Buff (5 times). When you take Damage, deal 1 Damage back to the attacker.
+
+Block:
+  effect: When destroyed, blocks up to 3 Damage.
+
+Shielding Hand:
+  speed: 1
+  effect: Buff. An ally gains 1 Shield that can block 3 Damage.
+
+Bulwark:
+  effect: Quick. Block up to 2 Damage for an ally (not yourself).
+
+Evasion:
+  effect: Quick. Avoid all Damage you would take from an attack.
+
+Last Stand:
+  speed: 1
+  effect: |
+    Gain all cards in your Discard pile as Shieldings.
+    Trash one of them and gain 1 Wound.
+
+Sidestep Dance:
+  effect: Quick. Gain all Quick cards in your Discard pile as Shieldings.
+
+
+# Utility
+
+Sprint:
+  effect: Quick. Draw 4 cards.
+
+Adrenaline Rush:
+  effect: When you play this, play 2 more cards.
+
+Eldritch Thought:
+  effect: |
+    When destroyed, blocks up to 2 Damage and position it however you like in your Discard pile.
+    While there, this is a copy of the card above it.
+
+Insight:
+  effect: |
+    Quick. Look at the top 3 cards in your Deck.
+    Gain this card as 1 Shield that can block 1 Damage.
+
+
+Abandon Hope:
+  effect: Quick. Trash 1 card from any party member's hand or Discard pile.
+
+
+
+
+# Buffs
+
+Cutting Verge:
+  speed: 6
+  targets: |
+    ... O ...
+  effect: Buff. When played, play another card. Until the start of your next Turn, whenever you play a card, deal 1 {Blood} Damage.
+
+Frenzy:
+  speed: 4
+  effect: |
+    Buff. You deal +2 Damage until the start of your next Turn.
+    When played, play another card.
+
+Powerful:
+  speed: 3
+  effect: Buff. An ally (or you) gets +100% Damage the next time they deal Damage.
+
+Double Down:
+  effect: Quick. Double all Buffs of an ally.
+
+Innervate:
+  speed: 1
+  effect: An ally (or you) puts any card from their Discard pile to their hand (except Innervate).
+
+Second Wind:
+  speed: 1
+  effect: An ally's (or your) next Card is played twice.
+
+Catalyst:
+  effect: Quick. Double all Debuffs on an enemy.
+
+
+
+# Combo
+
+Trace:
+  effect: This is always a copy of your last played card.
+
+Strategic Retreat:
+  effect: |
+    Quick. Put this card and the rest of your hand on the bottom of your deck.
+    Then draw 3 cards.
+
+Preparation:
+  speed: 6
+  effect: |
+    Buff. For the rest of the fight, draw +1 card at the start of your turn.
+
+Echo Chamber:
+  effect: Quick. Form your Discard pile as a new deck and destroy your previous deck.
+
+
+
+Ignite:
+  speed: 3
+  targets: |
+    ... O ...
+  effect: Debuff. Target takes 2 Damage at the end of each Round.
+
+
+
+
+
+# Crowd Control
+
+Slam:
+  speed: 5
+  target: |
+    ... O ...
+  damage: 2
+  effect: Change the position of the chosen target.
+
+Bash:
+  speed: 3
+  targets: |
+    ... O ... X ]
+  damage: 1
+  type: Lightning
+  effect: Stuns the target.
+
+Mind Blast:
+  speed: 1
+  targets: |
+    ... O ...
+  damage: 3
+  type: Frost
+  effect: Learn the target's next move in advance.
+
+Wyrd Tap:
+  speed: 3
+  targets: |
+    [ X ... O ... X ]
+  effect: Choose an enemy. Immediately do its last done play (with its targeting).
+
+Hazing:
+  targets: "... O ..."
+  effect: Quick. Lower target's current speed (and attack) to 1.
+
+Crippling Fury:
+  speed: 4
+  targets: |
+    ... O ...
+  damage: 2
+  effect: Lower target's current (or next) speed by 3.
+
+
+
+
+
+Wild Animal:
+  speed: 0
+  effect: Summon a Wild Animal on a space next to you!
+  abilities:
+    - range: 1-2
+      targets: |
+        [ O ...
+      damage: 2
+      type: Physical
+    - range: 3-6
+      targets: |
+        [ X ... O ...
+      damage: 1
+      type: Physical
+  health: 4
+
+
+
+# ----------------- BANES ------------------
+
+Wound:
+  effect: |
+    When played or destroyed, take 2 Damage.
+    Trashed on Adventure end.
+
+Heavy Wound:
+  effect: |
+    When played or destroyed, take 3 Damage.
+    Trashed on Adventure end.
+
+Blunt Wound:
+  effect: |
+    Unplayable. When drawn or destroyed, shuffle a card from your hand back into your deck.
+    Trashed on Adventure end.

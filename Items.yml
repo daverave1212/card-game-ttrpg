@@ -1,0 +1,130 @@
+
+# Target types symbols:
+#   - O   possible target (one)
+#   - O O possible targets (2)
+#   - OO  AoE (2)
+#   - ... doesn't matter what's there
+#   - [   wall
+#   - ]   wall
+#   - X   not this target
+
+
+# ------------ Weapons -------------
+
+Dagger:
+  speed: 4
+  targets: |
+    [ X ... O ... X ]
+  damage: 1
+  effect: Buff. Your next damaging card deals +1 Damage.
+
+Shortsword:
+  speed: 2
+  targets: |
+    ... O ...
+  damage: 1
+
+Bow:
+  speed: 1
+  targets: |
+    ... O ]
+  damage: 1-2
+
+Greatsword:
+  speed: 0
+  targets: |
+    [ OO ...
+  damage: 1
+
+Rapier:
+  speed: 5
+  targets: |
+    [ X O ...
+  damage: 1
+  effect: Buff. Your next card gains +1 Speed.
+
+Sword & Shield:
+  speed: 3
+  targets: |
+    [ O ...
+  damage: 1
+  effect: Debuff. The target deals -1 Damage (if any) on its next play.
+
+
+
+
+# --------------- TRINKETS ---------------
+
+Armband of Agility:
+  rarity: Common
+  targets: "[ O ..."
+  effect: Your single-target abilities can target the front-most target, even if they couldn't
+
+Fencer's Hat Feather:
+  rarity: Common
+  targets: "... O ]"
+  effect: Your single-target abilities can target the back-most target, even if they couldn't
+
+Divinig Rod:
+  rarity: Common
+  effect: On each combat start, draw 1 card.
+
+
+
+
+
+
+
+Dreamcatcher:
+  rarity: Rare
+  effect: On each combat start, draw 2 card.
+
+
+
+
+
+
+
+Fire Amulet:
+  rarity: Epic
+  effect: You deal +1 baseline Fire Damage.
+
+Frost Crystal:
+  rarity: Epic
+  effect: You deal +1 baseline Frost Damage.
+
+Lightning Pendant:
+  rarity: Epic
+  effect: You deal +1 baseline Lightning Damage.
+
+Sword of Thorns:
+  rarity: Epic
+  effect: Whenever you destroy a card from your hand, gain +1 Damage (if any) on your next card.
+  notes: This acts as a special Buff, but not in the Buff zone.
+  counters: 4
+
+Black Box:
+  rarity: Epic
+  effect: Start each combat with 2 random temporary Common or Rare items (roll a die; 1-3 Common, 4-6 rare).
+
+
+
+Blade of Refraction:
+  rarity: Legendary
+  targets: |
+    [ X ... O ... X ]
+  effect: Whenever you draw a card, deal 1 Damage.
+
+
+
+
+
+
+
+
+
+
+# ------------- CONSUMABLES ---------------
+Healing Potion:
+  speed:
+  effect: An ally 
